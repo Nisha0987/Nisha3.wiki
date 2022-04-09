@@ -1,0 +1,6 @@
+Getting AWS certified opens up a lot of doors for you to find an excellent, high-paying job. It increases your credibility, which will help you advance in your work. AWS Cloud Architect links engineers with partners and technical management in the same way that it engages with customers.
+The majority of the characteristics of a real computer are replicated in AWS's virtual computer, including processing CPUs and GPUs, local/RAM, hard-disk/SSD storage, a variety of working frameworks, networking, and pre-loaded application software, such as application server, databases, and Customer Relationship Management (CRM).
+
+AWS (Amazon Web Services) is the world's most comprehensive and widely used cloud platform, with over 175 fully-featured services available from data centers all around the world. Many clients, including fast-growing start-ups, Fortune 500 enterprises, and government agencies, rely on AWS to reduce costs, improve agility, and accelerate innovation.
+While browsing YouTube, I emerged across videos so mostly on the  Importance of AWS. After watching this video, I realized that AWS is one of the most popular topics in the [AWS Course](https://youtu.be/cJLJrLlZ8no) right now.
+
